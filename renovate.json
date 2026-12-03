@@ -30,7 +30,7 @@
       "matchPackageNames": ["renovate/renovate"],
       "groupName": "Renovate",
       "commitMessageTopic": "Renovate: {{{depName}}}",
-      "matchUpdateTypes": ["minor", "patch"],
+      "matchUpdateTypes": ["minor", "patch", "major"],
       "schedule": ["* 8-12 * * 1"],
       "automerge": true
     }
