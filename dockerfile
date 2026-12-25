@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=renovate/renovate
-FROM renovate/renovate:45.35
+FROM renovate/renovate:45.53
 
 USER root
 # hungarian mirror to make the build faster on my selfhosted runner
